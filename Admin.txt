@@ -1,7 +1,7 @@
 add and remove users
 change the roles
 manage database
-closing connections
+closing database connections
 
 change 1
 change 2 in harsh's database
