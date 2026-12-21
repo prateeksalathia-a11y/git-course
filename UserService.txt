@@ -1,7 +1,6 @@
 Get the user data....
 Process The Data
 
-create an avatar for user
 
 login and logout
 
